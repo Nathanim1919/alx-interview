@@ -2,7 +2,6 @@
 """
 Solution to the nqueens problem
 """
-import utils.session
 import sys
 
 
